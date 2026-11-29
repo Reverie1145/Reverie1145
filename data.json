@@ -8,18 +8,18 @@
     "reverse engineering"
   ],
   "state": "IDLE",
-  "state_detail": "last public push 12d ago",
+  "state_detail": "last public push 22d ago",
   "metrics": [
     {
-      "value": "4",
+      "value": "3",
       "label": "public repos"
     },
     {
-      "value": "9",
+      "value": "3",
       "label": "commits · 30d"
     },
     {
-      "value": "9",
+      "value": "3",
       "label": "commits · 90d"
     }
   ],
@@ -86,8 +86,7 @@
       0,
       0,
       0,
-      1,
-      6,
+      2,
       0,
       0,
       0,
@@ -101,7 +100,8 @@
       0,
       0,
       0,
-      1,
+      0,
+      0,
       0,
       0,
       0,
@@ -116,19 +116,13 @@
       0,
       0
     ],
-    "total": 9,
+    "total": 3,
     "caption": "public commits · rolling 90 days",
     "left_label": "90d ago",
     "right_label": "today",
     "empty": "no public activity in this window"
   },
   "projects": [
-    {
-      "name": "veladec",
-      "desc": "A small decompiler for watch app bundles. Single file, no dependencies.",
-      "initials": "VE",
-      "tag": "PUBLIC"
-    },
     {
       "name": "ReverieAgent",
       "desc": "Autonomous multi-agent orchestration desktop app - Rust actor runtime, Tauri v2, React. A Meta-Orchestrator designs the swarm; every agent g",
@@ -150,5 +144,5 @@
     "Linux",
     "Docker"
   ],
-  "generated_at": "2026-11-28T01:43:33+00:00"
+  "generated_at": "2026-11-29T00:10:22+00:00"
 }
