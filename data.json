@@ -8,14 +8,14 @@
     "reverse engineering"
   ],
   "state": "IDLE",
-  "state_detail": "last public push 23d ago",
+  "state_detail": "last public push 24d ago",
   "metrics": [
     {
       "value": "3",
       "label": "public repos"
     },
     {
-      "value": "3",
+      "value": "1",
       "label": "commits · 30d"
     },
     {
@@ -25,7 +25,6 @@
   ],
   "activity": {
     "days": [
-      0,
       0,
       0,
       0,
@@ -114,6 +113,7 @@
       0,
       0,
       0,
+      0,
       0
     ],
     "total": 3,
@@ -144,5 +144,5 @@
     "Linux",
     "Docker"
   ],
-  "generated_at": "2026-11-30T00:58:30+00:00"
+  "generated_at": "2026-12-01T08:47:31+00:00"
 }
