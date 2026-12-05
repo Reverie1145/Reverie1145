@@ -8,7 +8,7 @@
     "reverse engineering"
   ],
   "state": "IDLE",
-  "state_detail": "last public push 27d ago",
+  "state_detail": "last public push 28d ago",
   "metrics": [
     {
       "value": "3",
@@ -25,8 +25,6 @@
   ],
   "activity": {
     "days": [
-      0,
-      0,
       0,
       0,
       0,
@@ -114,6 +112,8 @@
       0,
       0,
       0,
+      0,
+      0,
       0
     ],
     "total": 3,
@@ -144,5 +144,5 @@
     "Linux",
     "Docker"
   ],
-  "generated_at": "2026-12-03T20:02:01+00:00"
+  "generated_at": "2026-12-05T01:28:04+00:00"
 }
