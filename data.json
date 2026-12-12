@@ -7,25 +7,24 @@
     "tooling",
     "reverse engineering"
   ],
-  "state": "DORMANT",
-  "state_detail": "last public push 34d ago",
+  "state": "ACTIVE",
+  "state_detail": "last public push today",
   "metrics": [
     {
-      "value": "3",
+      "value": "11",
       "label": "public repos"
     },
     {
-      "value": "0",
+      "value": "15",
       "label": "commits · 30d"
     },
     {
-      "value": "3",
+      "value": "18",
       "label": "commits · 90d"
     }
   ],
   "activity": {
     "days": [
-      0,
       0,
       0,
       0,
@@ -114,9 +113,10 @@
       0,
       0,
       0,
-      0
+      0,
+      15
     ],
-    "total": 3,
+    "total": 18,
     "caption": "public commits · rolling 90 days",
     "left_label": "90d ago",
     "right_label": "today",
@@ -124,15 +124,21 @@
   },
   "projects": [
     {
-      "name": "ReverieAgent",
-      "desc": "Autonomous multi-agent orchestration desktop app - Rust actor runtime, Tauri v2, React. A Meta-Orchestrator designs the swarm; every agent g",
-      "initials": "RE",
+      "name": "astrobox-resource-979831079850",
+      "desc": "AstroBox resource: 华灯金线",
+      "initials": "AR",
       "tag": "PUBLIC"
     },
     {
-      "name": "nocturne-open",
-      "desc": "Nocturne — Fabric client for Minecraft 26.2: NanoVG UI, modules, scripting, packer",
-      "initials": "NO",
+      "name": "AstroBox-Repo",
+      "desc": "Official software repo for AstroBox",
+      "initials": "AR",
+      "tag": "PUBLIC"
+    },
+    {
+      "name": "astrobox-resource-979889413893",
+      "desc": "AstroBox resource: 樱见剧场",
+      "initials": "AR",
       "tag": "PUBLIC"
     }
   ],
@@ -144,5 +150,5 @@
     "Linux",
     "Docker"
   ],
-  "generated_at": "2026-12-11T09:31:38+00:00"
+  "generated_at": "2026-12-12T09:58:42+00:00"
 }
