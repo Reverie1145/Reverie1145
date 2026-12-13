@@ -8,24 +8,23 @@
     "reverse engineering"
   ],
   "state": "ACTIVE",
-  "state_detail": "last public push today",
+  "state_detail": "last public push 1d ago",
   "metrics": [
     {
-      "value": "11",
+      "value": "5",
       "label": "public repos"
     },
     {
-      "value": "15",
+      "value": "1",
       "label": "commits · 30d"
     },
     {
-      "value": "18",
+      "value": "4",
       "label": "commits · 90d"
     }
   ],
   "activity": {
     "days": [
-      0,
       0,
       0,
       0,
@@ -114,9 +113,10 @@
       0,
       0,
       0,
-      15
+      1,
+      0
     ],
-    "total": 18,
+    "total": 4,
     "caption": "public commits · rolling 90 days",
     "left_label": "90d ago",
     "right_label": "today",
@@ -124,21 +124,21 @@
   },
   "projects": [
     {
-      "name": "astrobox-resource-979831079850",
-      "desc": "AstroBox resource: 华灯金线",
-      "initials": "AR",
-      "tag": "PUBLIC"
-    },
-    {
       "name": "AstroBox-Repo",
       "desc": "Official software repo for AstroBox",
       "initials": "AR",
       "tag": "PUBLIC"
     },
     {
-      "name": "astrobox-resource-979889413893",
-      "desc": "AstroBox resource: 樱见剧场",
-      "initials": "AR",
+      "name": "BlueGlass-Depth-Band10Pro",
+      "desc": "星夜琉璃 液态景深 - Xiaomi Smart Band 10 Pro (xmb10p) 4-in-1 Liquid Glass Depth Watchface for AstroBox",
+      "initials": "BD",
+      "tag": "PUBLIC"
+    },
+    {
+      "name": "ReverieAgent",
+      "desc": "Autonomous multi-agent orchestration desktop app - Rust actor runtime, Tauri v2, React. A Meta-Orchestrator designs the swarm; every agent g",
+      "initials": "RE",
       "tag": "PUBLIC"
     }
   ],
@@ -150,5 +150,5 @@
     "Linux",
     "Docker"
   ],
-  "generated_at": "2026-12-12T09:58:42+00:00"
+  "generated_at": "2026-12-13T07:49:14+00:00"
 }
