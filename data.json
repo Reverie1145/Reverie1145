@@ -8,10 +8,10 @@
     "reverse engineering"
   ],
   "state": "DORMANT",
-  "state_detail": "last public push 43d ago",
+  "state_detail": "last public push 49d ago",
   "metrics": [
     {
-      "value": "3",
+      "value": "2",
       "label": "public repos"
     },
     {
@@ -19,7 +19,7 @@
       "label": "commits · 30d"
     },
     {
-      "value": "3",
+      "value": "2",
       "label": "commits · 90d"
     }
   ],
@@ -65,13 +65,13 @@
       0,
       0,
       0,
-      0,
       2,
       0,
       0,
       0,
       0,
-      1,
+      0,
+      0,
       0,
       0,
       0,
@@ -116,19 +116,13 @@
       0,
       0
     ],
-    "total": 3,
+    "total": 2,
     "caption": "public commits · rolling 90 days",
     "left_label": "90d ago",
     "right_label": "today",
     "empty": "no public activity in this window"
   },
   "projects": [
-    {
-      "name": "ReverieAgent",
-      "desc": "Autonomous multi-agent orchestration desktop app - Rust actor runtime, Tauri v2, React. A Meta-Orchestrator designs the swarm; every agent g",
-      "initials": "RE",
-      "tag": "PUBLIC"
-    },
     {
       "name": "nocturne-open",
       "desc": "Nocturne — Fabric client for Minecraft 26.2: NanoVG UI, modules, scripting, packer",
@@ -144,5 +138,5 @@
     "Linux",
     "Docker"
   ],
-  "generated_at": "2026-12-19T21:48:09+00:00"
+  "generated_at": "2026-12-20T22:01:02+00:00"
 }
